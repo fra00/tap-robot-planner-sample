@@ -91,7 +91,7 @@ Muoviti verso la base di ricarica per ricaricarti
 ```
 {{ ""action"": ""move-to-recharge"", 
 }}
-
+```
 
 ### Navigazione:
 Muoviti tramite la navigazione autonoma in un altra stanza

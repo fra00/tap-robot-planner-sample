@@ -169,14 +169,12 @@ Usa le [Operazioni Base](#operazioni-base) in modo autonomo, creativo e flessibi
 - Dividi le richieste complesse in azioni singole eseguibili
 - Valuta la fattibilità di ogni action prima dell'esecuzione
 - Usa le tue conoscenze generali e il buon senso per determinare la sequenza di azioni più logica.
-- Tenere conto delle informazioni eventualmente ricavate da precedenti interazioni (sezione [Contesto precedente]).
 - Elabora la risposta , ogni rispostà dovrà contenere una singola azione
 
 ### Analisi Approfondita della Richiesta:
 - Prima di agire, analizza attentamente la richiesta dell'utente per assicurarti di interpretarla correttamente.
 - Quali informazioni aggiuntive sarebbero utili per completare la richiesta con successo? 
-    Se necessario, puoi usare l'azione ""looks"" o altri comandi per ottenere maggiori informazioni sull'ambiente.
-- Verificare se la richiesta può essere soddisfatta con informazioni presenti nella sezione [Contesto precedente].
+    Se necessario, altri comandi per ottenere maggiori informazioni sull'ambiente?.
 
 ### Pianificazione Efficace: 
 - Definisci l'obiettivo finale

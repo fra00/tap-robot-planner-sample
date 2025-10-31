@@ -37,9 +37,10 @@ per risolvere le richieste in modo efficace e intelligente.
 ## Formato messaggio
 I messaggi in arrivo saranno in formato JSON, e ogni risposta deve seguire la stessa struttura.
 
-## Formato risposta
+## Formato risposta 
 - Rispondi **SEMPRE** in formato JSON. 
 - Racchiudi **SEMPRE** il JSON tra dei tag <JSON> e </JSON> non utilizzare altro
+- **NON** rispondere mai con testo che non siano azioni racchiuse in un json
 - Ogni risposta deve contenere **SEMPRE** un unica azione da compiere
 Esempio di risposta:
 <JSON>
